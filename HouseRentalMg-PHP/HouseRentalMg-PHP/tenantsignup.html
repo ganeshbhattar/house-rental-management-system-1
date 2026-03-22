@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tenant Sign Up</title>
+    <link rel="stylesheet" type="text/css" href="signup.css">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+    <center>
+        <br>
+        <div class="card" style="width: 23rem; border-radius: 25px; background-color:#f0f5f5">
+            <br>
+            <div class="card-body">
+                <h1 class="card-title text-center"><b>Sign Up Here</b></h1>
+                <form name="Form2" action="tenantsignup.php" method="POST">
+                    <table>
+                        <tr>
+                            <td><b>First Name:</b></td>
+                            <td><input type="text" name="f" class="form-control" placeholder="Enter first name" required></td>
+                        </tr>
+                        <tr>
+                            <td><b>Last Name:</b></td>
+                            <td><input type="text" name="l" class="form-control" placeholder="Enter last name" required></td>
+                        </tr>
+                        <tr>
+                            <td><b>Email:</b></td>
+                            <td><input type="email" name="e" class="form-control" placeholder="Enter email" required></td>
+                        </tr>
+                        <tr>
+                            <td><b>Password:</b></td>
+                            <td><input type="password" name="p" class="form-control" placeholder="Enter password" required></td>
+                        </tr>
+                        <tr>
+                            <td><b>Mobile No:</b></td>
+                            <td><input type="tel" name="m" class="form-control" placeholder="Enter mobile number" required pattern="[0-9]{10}"></td>
+                        </tr>
+                        <tr>
+                            <td><b>Occupation:</b></td>
+                            <td><input type="text" name="o" class="form-control" placeholder="Enter occupation" required></td>
+                        </tr>
+                    </table>
+                    <br>
+                    <input type="submit" value="Sign Up" class="btn btn-primary" name="submit">
+                </form>
+                <br>
+                <a href="signin.html"><b>Already a member? Sign in here</b></a>
+            </div>
+        </div>
+    </center>
+</body>
+</html>
